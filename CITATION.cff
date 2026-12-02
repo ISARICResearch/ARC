@@ -200,6 +200,6 @@ license: MIT
 version: 1.6.0
 date-released: 2026-09-29
 identifiers:
-  - description: ARC Release v1.6.0
+  - description: ARC Release v1.6.1
     type: doi
     value: "10.5281/zenodo.14113727"
